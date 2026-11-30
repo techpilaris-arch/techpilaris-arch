@@ -1,16 +1,39 @@
-## Hi there 👋
+# Pilaris Tech
 
-<!--
-**techpilaris-arch/techpilaris-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Intelligence • Power BI • Data Analytics
 
-Here are some ideas to get you started:
+A Pilaris Tech desenvolve soluções de Business Intelligence para transformar dados em informações mais claras para acompanhamento de desempenho e tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Especialidades
+
+**Power BI**  
+Dashboards, indicadores e visualizações interativas.
+
+**Data Analytics**  
+Análise e exploração de dados para identificação de padrões e oportunidades.
+
+**DAX**  
+Criação de métricas e indicadores para análise de desempenho.
+
+**Power Query**  
+Tratamento, transformação e preparação de dados.
+
+
+## Projetos
+
+### Amazon Product Intelligence
+
+Dashboard desenvolvido em Power BI para análise de produtos, preços, descontos e avaliações.
+
+**Tecnologias:** Power BI • DAX • Power Query • Data Visualization
+
+
+
+
+## Ferramentas
+
+Power BI · DAX · Power Query · Excel · GitHub
+
+
+
